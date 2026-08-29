@@ -565,40 +565,56 @@
       </div>
     </div>
   </section>
-  <section id="gallery">
-    <div class="section-inner reveal">
-      <span class="eyebrow">Moments</span>
-      <h2 style="font-size:clamp(30px,5vw,46px); margin-top:10px; color:var(--olive-dark);">Gallery</h2>
-    </div>
-    <div class="g-grid reveal d1" id="galleryGrid">
-      <!--
-        ============================================================
-        GALLERY IMAGES — HOW TO SWAP IN YOUR OWN PHOTOS
-        Each line below is one photo. To use your own:
-          1. Put your photos in a folder named "images" next to
-             this HTML file (e.g. images/photo-1.jpg).
-          2. Replace the src="..." value on each line with your
-             own path, e.g. src="images/photo-1.jpg"
-        The placeholders below (picsum.photos) are neutral stock
-        photography that will always load, so nothing looks broken
-        until you replace them.
-        ============================================================
-      -->
-      <div class="g-item"><img loading="lazy" src="images/Photo1" alt="Wedding gallery Photo 1"><span class="g-plus">View</span></div>
+  ```html
+<section id="gallery">
+  <div class="section-inner reveal">
+    <span class="eyebrow">Moments</span>
+    <h2 style="font-size:clamp(30px,5vw,46px); margin-top:10px; color:var(--olive-dark);">
+      Gallery
+    </h2>
+  </div>
 
-      <div class="g-item"><img loading="lazy" src="images/Photo2" alt="Wedding gallery Photo 2"><span class="g-plus">View</span></div>
-      
-      <div class="g-item"><img loading="lazy" src="images/Photo3" alt="Wedding gallery Photo 3"><span class="g-plus">View</span></div>
-      
-      <div class="g-item"><img loading="lazy" src="images/Photo4" alt="Wedding gallery Photo 4"><span class="g-plus">View</span></div>
-      
-      <div class="g-item"><img loading="lazy" src="images/Photo5" alt="Wedding gallery Photo 5"><span class="g-plus">View</span></div>
-      
-      <div class="g-item"><img loading="lazy" src="images/Photo6" alt="Wedding gallery Photo 6"><span class="g-plus">View</span></div>
-      
-      <div class="g-item"><img loading="lazy" src="images/Photo7" alt="Wedding gallery Photo 7"><span class="g-plus">View</span></div>
+  <div class="g-grid reveal d1" id="galleryGrid">
+
+    <div class="g-item">
+      <img loading="lazy" src="./images/Photo1.jpg" alt="Wedding gallery Photo 1">
+      <span class="g-plus">View</span>
     </div>
-  </section>
+
+    <div class="g-item">
+      <img loading="lazy" src="./images/Photo2.jpg" alt="Wedding gallery Photo 2">
+      <span class="g-plus">View</span>
+    </div>
+
+    <div class="g-item">
+      <img loading="lazy" src="./images/Photo3.jpg" alt="Wedding gallery Photo 3">
+      <span class="g-plus">View</span>
+    </div>
+
+    <div class="g-item">
+      <img loading="lazy" src="./images/Photo4.jpg" alt="Wedding gallery Photo 4">
+      <span class="g-plus">View</span>
+    </div>
+
+    <div class="g-item">
+      <img loading="lazy" src="./images/Photo5.jpg" alt="Wedding gallery Photo 5">
+      <span class="g-plus">View</span>
+    </div>
+
+    <div class="g-item">
+      <img loading="lazy" src="./images/Photo6.jpg" alt="Wedding gallery Photo 6">
+      <span class="g-plus">View</span>
+    </div>
+
+    <div class="g-item">
+      <img loading="lazy" src="./images/Photo7.jpg" alt="Wedding gallery Photo 7">
+      <span class="g-plus">View</span>
+    </div>
+
+  </div>
+</section>
+```
+
   <section id="rsvp">
     <div class="section-inner reveal">
       <span class="eyebrow">Join Us</span>
