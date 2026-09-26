@@ -399,12 +399,33 @@
 
   /* ---------- FOOTER ---------- */
   footer{
-    background-color:rgba(20,25,13,0.82); color:var(--cream-deep); text-align:center; padding:64px 20px 36px;
+    position:relative; text-align:center; color:var(--cream-deep);
+    padding:84px 20px 34px; margin-top:40px;
+    background:
+      radial-gradient(ellipse at 50% 0%, rgba(216,183,131,0.16), transparent 60%),
+      linear-gradient(180deg, #34412a 0%, #262f1c 100%);
+    border-top:1px solid rgba(216,183,131,0.5);
   }
-  footer .script{ font-size:34px; color:var(--gold-soft); display:block; margin-bottom:8px; }
-  footer .f-names{ font-family:'Playfair Display',serif; font-size:22px; color:var(--cream); margin-bottom:26px; }
-  footer .f-line{ width:40px; height:1px; background:var(--gold-soft); margin:26px auto; }
-  footer small{ font-size:11px; letter-spacing:0.15em; opacity:0.6; }
+  .f-mono{
+    position:absolute; top:0; left:50%; transform:translate(-50%,-50%);
+    width:72px; height:72px; border-radius:50%;
+    background:radial-gradient(circle at 35% 30%, #c79a5a, var(--gold) 70%);
+    color:#fff6de; display:flex; align-items:center; justify-content:center;
+    font-family:'Cormorant Garamond',serif; font-style:italic; font-size:22px;
+    border:4px solid #f3ead5; box-shadow:0 10px 24px -8px rgba(0,0,0,0.5);
+  }
+  footer .script{ font-size:26px; color:var(--gold-soft); display:block; }
+  .f-names{ font-family:'Playfair Display',serif; font-size:clamp(30px,5vw,40px); color:#fbf5e6; margin:4px 0 14px; }
+  .f-date{ display:inline-flex; align-items:center; gap:14px; font-size:12px; letter-spacing:0.35em; color:var(--gold-soft); }
+  .f-date::before, .f-date::after{ content:''; width:34px; height:1px; background:rgba(216,183,131,0.6); }
+  .f-dua{ font-family:'Cormorant Garamond',serif; font-style:italic; font-size:17px; color:rgba(238,227,198,0.75); margin:22px auto 0; max-width:420px; }
+  .f-credit{
+    margin-top:40px; padding-top:20px; border-top:1px solid rgba(216,183,131,0.18);
+    font-size:11px; letter-spacing:0.22em; text-transform:uppercase; color:rgba(238,227,198,0.55);
+  }
+  .f-credit a{ color:var(--gold-soft); text-decoration:none; font-weight:500; letter-spacing:0.18em; border-bottom:1px solid transparent; transition:border-color .25s ease, color .25s ease; }
+  .f-credit a:hover{ color:#fbf5e6; border-color:var(--gold-soft); }
+  .f-credit .heart{ color:#d8b783; }
 
   /* ---------- DECOR SVG (signature vine motif) ---------- */
   .vine{ color:var(--olive-mid); opacity:0.8; }
@@ -441,7 +462,7 @@
     .t-item .t-num{ left:0 !important; right:auto !important; }
     .cd-grid{ gap:8px; }
     .cd-box{ padding:14px 2px; }
-    footer{ padding:56px 20px 100px; }
+    footer{ padding:76px 20px calc(96px + env(safe-area-inset-bottom)); }
   }
   @media (max-width:480px){
     .g-grid{ grid-auto-rows:110px; }
@@ -546,7 +567,6 @@
         <p>Lakeside Manor Road, Negombo, Sri Lanka<br>An open-air garden venue overlooking the lagoon, chosen for its quiet elegance and golden evening light.</p>
         <div class="btn-row">
           <a class="btn solid" href="https://www.google.com/maps/search/?api=1&query=Negombo+Sri+Lanka+Garden+Pavilion" target="_blank" rel="noopener">Get Directions</a>
-          <a class="btn" href="tel:+94770000000">Call Venue</a>
         </div>
       </div>
       <div class="venue-map">
@@ -674,20 +694,21 @@
     <div class="rsvp-card reveal">
       <span class="script" style="font-size:22px; color:var(--gold); display:block; margin-bottom:14px;">Kindly Respond By</span>
       <h3 style="font-size:26px; color:var(--olive-dark); margin-bottom:16px;">20 November 2026</h3>
-      <p>We would love to celebrate this special day with you. Please let us know if you'll be joining us by sending a quick message — we can't wait to see you there.</p>
+      <p>We can't wait to celebrate with you — kindly let us know if you'll be joining us.</p>
       <div class="rsvp-actions">
-        <a class="btn solid" href="https://wa.me/94770000000?text=Assalamu%20Alaikum!%20I%20would%20love%20to%20confirm%20my%20attendance%20for%20Afsal%20%26%20Aayisha's%20wedding%20on%2010%20December%202026." target="_blank" rel="noopener">RSVP via WhatsApp</a>
-        <a class="btn" href="tel:+94770000000">Call Us</a>
+        <a class="btn solid" href="https://wa.me/94716903578?text=Assalamu%20Alaikum!%20I%20would%20love%20to%20confirm%20my%20attendance%20for%20Afsal%20%26%20Aayisha's%20wedding%20on%2010%20December%202026." target="_blank" rel="noopener">RSVP via WhatsApp</a>
+        <a class="btn" href="tel:+94716903578">Call Us</a>
       </div>
     </div>
   </section>
 
   <footer>
-    <span class="script">With Love,</span>
+    <div class="f-mono">A&amp;A</div>
+    <span class="script">With love,</span>
     <div class="f-names">Afsal &amp; Aayisha</div>
-    <svg class="divider" viewBox="0 0 100 20" fill="none" style="color:var(--gold-soft)"><path d="M2 10 C 25 -2, 40 22, 50 10 C 60 -2, 75 22, 98 10" stroke="currentColor" stroke-width="1"/></svg>
-    <div class="f-line"></div>
-    <small>10 · 12 · 2026 — Negombo, Sri Lanka</small>
+    <div class="f-date">10 · 12 · 2026</div>
+    <p class="f-dua">May Allah bless this union with love, mercy and barakah.</p>
+    <div class="f-credit">Crafted with <span class="heart">♡</span> by <a href="https://dearday.lk" target="_blank" rel="noopener">dearday.lk</a></div>
   </footer>
 
 </main>
